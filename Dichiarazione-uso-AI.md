@@ -5,7 +5,7 @@
 ### Scopo
 Ho usato l'AI per ragionare sulla progettazione, capire gli errori di build e di test e velocizzare la scrittura dei test, mantenendo io il controllo delle scelte e del codice finale.
 
-### Contributo dell'autore (Dut17)
+### Contributo dell'autore (Io)
 - Scelta del tipo di gioco, delle regole, del sistema di livelli ed esperienza e dei valori di vita dei nemici
 - Scelta delle tecnologie: JSON per il salvataggio e JavaFX per l'interfaccia
 - Scrittura del codice
